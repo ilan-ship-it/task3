@@ -1,0 +1,19 @@
+th{
+    text-align: center;
+}.result{
+    text-align: right;
+} 
+td{
+    text-align: center;
+    color: rgb(12, 6, 45);
+    font-size: medium;
+    font-style: italic;
+    height:30px;
+    width: 45px;
+}table{
+    border: 1cm;
+    color: black;
+
+    background-image:url(background-color.png);
+    background-size: cover;
+}
